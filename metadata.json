@@ -1,0 +1,6 @@
+{
+  "name": "Pet Care Clinic Kothrud",
+  "description": "Ultra-premium veterinary website for Kothrud, Pune, featuring AI diagnostics, digital checklists, and full-fidelity pictorial presentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
